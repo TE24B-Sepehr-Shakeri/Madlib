@@ -1,0 +1,14 @@
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\bin\Debug\net9.0\Madlib.exe
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\bin\Debug\net9.0\Madlib.deps.json
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\bin\Debug\net9.0\Madlib.runtimeconfig.json
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\bin\Debug\net9.0\Madlib.dll
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\bin\Debug\net9.0\Madlib.pdb
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.AssemblyInfoInputs.cache
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.AssemblyInfo.cs
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.csproj.CoreCompileInputs.cache
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.dll
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\refint\Madlib.dll
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.pdb
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\Madlib.genruntimeconfig.cache
+C:\Users\sepehr.shakeri\Documents\Madlib\Madlib\obj\Debug\net9.0\ref\Madlib.dll
